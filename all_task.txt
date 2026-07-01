@@ -1,0 +1,39 @@
+caption = input("Enter Instagram caption: ")
+
+print("First 10 characters:")
+print(caption[:10])
+
+
+def extract_artist(song_title):
+    pos = song_title.index("-")
+    return song_title[pos + 1:].strip()
+
+song = "Shape of You - Ed Sheeran"
+print(extract_artist(song))
+
+
+def reverse_message(message):
+    result =""
+    i = len(message)-1
+    while i >=0:
+        result +=message[i]
+        i-=1
+        return result
+print(reverse_message("Hello"))
+
+
+
+description = "Samsung Galaxy M35 5G Mobile Phone"
+
+words = description.split()
+
+print("First Word:", words[0])
+print("Last Word:", words[-1])
+print("Total Words:", len(words))
+
+
+
+def mask_phone_number(phone):
+    return "******" + phone[-4:]
+
+print(mask_phone_number("9876543210"))
